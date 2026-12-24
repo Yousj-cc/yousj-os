@@ -93,3 +93,7 @@ tools are Python.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## License
+
+MIT + NO CLAUDE License (MITNC-1.0) — see [LICENSE](LICENSE). No Claude / Anthropic use permitted.
